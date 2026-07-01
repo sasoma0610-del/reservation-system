@@ -31,10 +31,10 @@ app.use(express.static(path.join(__dirname, "public")));
 
 const communityCenters = [
   "中央公民館",
-  "東部公民館",
-  "西部公民館",
-  "南部公民館",
-  "北部公民館"
+  "安原公民館",
+  "第三地区公民館",
+  "城東公民館",
+  "大手公民館"
 ];
 
 // 全予約を取得
