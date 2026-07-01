@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>公民館バンド予約システム</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>公民館バンド予約システム</h1>
+
+    <section class="card">
+      <h2>予約する</h2>
+
+      <label for="date">日付を選択</label>
+      <input type="date" id="date" />
+
+      <label for="timeSlot">時間帯を選択</label>
+      <select id="timeSlot">
+        <option value="">選択してください</option>
+        <option value="午前">午前</option>
+        <option value="午後">午後</option>
+        <option value="夜">夜</option>
+      </select>
+
+      <button id="searchCentersBtn">空いている公民館を表示</button>
+
+      <div id="availableCentersArea" class="hidden">
+        <label for="center">空いている公民館</label>
+        <select id="center"></select>
+      </div>
+
+      <label for="name">氏名</label>
+      <input type="text" id="name" placeholder="例：山田太郎" />
+
+      <label for="bandName">バンド名</label>
+      <input type="text" id="bandName" placeholder="例：Blue Stars" />
+
+      <button id="reserveBtn">予約する</button>
+
+      <p id="message"></p>
+    </section>
+
+    <section class="card">
+      <h2>予約状況</h2>
+
+      <label for="filterDate">表示する日付</label>
+      <input type="date" id="filterDate" />
+
+      <button id="showAllBtn">全予約を表示</button>
+
+      <div id="reservationList"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
